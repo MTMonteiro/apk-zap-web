@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#25d466",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#122017",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Zap-Scan Dashboard</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10 border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+<h1 class="ml-3 text-lg font-bold leading-tight tracking-tight flex-1">Zap-Scan</h1>
+<div class="flex items-center justify-end gap-2">
+<button class="flex size-10 items-center justify-center rounded-full bg-primary text-white hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</header>
+<!-- Content -->
+<main class="flex-1 px-4 py-6">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold tracking-tight">My Sessions</h2>
+<span class="text-xs font-semibold px-2 py-1 bg-primary/10 text-primary rounded-full uppercase tracking-wider">3 Total</span>
+</div>
+<div class="space-y-4">
+<!-- Session Card: Work Account -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-primary/10 shadow-sm">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/20" data-alt="Professional office worker avatar profile picture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNxWDC98jWwae7E464YSAoy1aI4drphxMcaLj_WhK-4covzKHdyX4JktyD9fixkErQEn0eiASwunozuk8tL_msoDrg4G43kB-_AYatPjrWBkvoO2zpwLB4t1EEFKfv4lm0mueXIHw_YgZfCV2rRUoT7ytGY2sI5lbrwd8BZYTZDa-cNse3N7WB-x6TEIBU6tIG6t8Kamhfhxjs57pBtdY24FuPb1EPFiIR40siwYlOe8jFUa10LlNHUNs9jL8lR_IdtoXKdJ1MHrw9');"></div>
+<div class="absolute bottom-0 right-0 h-4 w-4 bg-primary rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-base font-semibold leading-none mb-1">Work Account</p>
+<p class="text-primary text-sm font-medium leading-normal">Active • <span class="text-slate-500 dark:text-slate-400 font-normal">last used 2m ago</span></p>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[80px] items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold hover:opacity-90 transition-opacity">
+                            Open
+                        </button>
+</div>
+</div>
+<!-- Session Card: Sales Team -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-primary/10 shadow-sm">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/20" data-alt="Sales team group icon or avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB01Vy3nCRmyGVismW726glX6bRcezhq0ZG3bqbbwNhJ2fvLKZbXhB2DvwmR3vD3goUQbilOAwAuCT6-KGSCjTwF_wKKnSreW0p-CPWsDE4pHub1FZnbZVMXRZZhwSFZVSzlaMVsL4jLJ1U_ekDbmEVsUonGlbXlqxNHtKTYX5YeuVzadKRLt6JwU_we_IWnKw0WPW1bgYagud7YQLl210xzE5QGpFnMCjwlQuI5UTcToxqdai5o9PuVxe27C1kXCwESRISSj9q9Gjs');"></div>
+<div class="absolute bottom-0 right-0 h-4 w-4 bg-primary rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-base font-semibold leading-none mb-1">Sales Team</p>
+<p class="text-primary text-sm font-medium leading-normal">Active • <span class="text-slate-500 dark:text-slate-400 font-normal">last used 15m ago</span></p>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[80px] items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold hover:opacity-90 transition-opacity">
+                            Open
+                        </button>
+</div>
+</div>
+<!-- Session Card: Personal -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm opacity-80">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-slate-200 dark:border-slate-700 grayscale" data-alt="Casual personal profile avatar photo" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0BANsIPYNiVk7oQLVkOnKD5CN7db6w22gYm1xa1js05f3ICzAmvrhuDmj4O23AaR2zCDzszUlEq48upcAMkQkc9KQ6Pvc-PPrRAloEGVzk3ihBqAlCO_ySvJKeDDjZgRd6nhiz7hzB2ZVc7uVbhvu1z_uULuh3RwGCakSIroX-9I1NvRfUrSd6e9qVbF1KIab6409Mf-tySKWf8Wjgy1hyFqnwk2wVFUvXj_JXtcsp3pvAkuzvUhof4hwF6TEJxbVqiIzUN29XA32');"></div>
+<div class="absolute bottom-0 right-0 h-4 w-4 bg-slate-400 rounded-full border-2 border-white dark:border-slate-800"></div>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-base font-semibold leading-none mb-1 text-slate-700 dark:text-slate-300">Personal</p>
+<p class="text-slate-500 text-sm font-medium leading-normal">Inactive</p>
+</div>
+<div class="shrink-0">
+<button class="flex min-w-[80px] items-center justify-center rounded-lg h-9 px-4 bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-semibold hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">
+                            Open
+                        </button>
+</div>
+</div>
+</div>
+<!-- Empty Space filler for scrolling -->
+<div class="h-24"></div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800">
+<div class="flex justify-around items-center px-4 pb-6 pt-3">
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl fill-1" style="font-variation-settings: 'FILL' 1;">chat_bubble</span>
+<p class="text-xs font-bold leading-normal tracking-wide">Sessions</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-500 dark:text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl">settings</span>
+<p class="text-xs font-medium leading-normal tracking-wide">Settings</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

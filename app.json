@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "temp-app",
+    "name": "zap-scan",
     "slug": "temp-app",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -12,6 +12,11 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.matheus.zapscan",
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS"
+      ],
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +48,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "fea12bfd-fb70-4276-beb1-286941851d44"
+      }
+    },
+    "owner": "mtmonteiro"
   }
 }
